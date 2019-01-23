@@ -1,4 +1,4 @@
-Welcome to the enimsg wiki!
+Welcome to the EniMSG wiki!
 
 1. Login https://enimsg.now.sh, click "Send Message", input the text and reciepent's gmail.
 2. EniMSG encrypt the message and send it via gmail, and give you a key hash, i.e. "AAABBB".
